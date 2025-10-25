@@ -1,0 +1,3 @@
+﻿# Supabase Configuration
+SUPABASE_URL = "https://ximyohxtndbkrushtzgg.supabase.co"
+SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhpbXlvaHh0bmRia3J1c2h0emdnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjEzODQ4ODMsImV4cCI6MjA3Njk2MDg4M30.Hjd1kOYCJP0LGu4RwhUj2qoOLBraDrU25FVWf5yHBWU"
